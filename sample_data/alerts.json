@@ -1,0 +1,42 @@
+[
+  {
+    "type": "flood_zone",
+    "river": "Krishna",
+    "severity": "high",
+    "description": "Krishna river belt — flood-prone during monsoon. Villages along Raichur-Manvi corridor at risk.",
+    "coordinates": [
+      [16.18, 76.40],
+      [16.20, 76.60],
+      [16.22, 76.80],
+      [16.21, 77.00],
+      [16.19, 77.20],
+      [16.18, 77.40],
+      [16.20, 77.60]
+    ],
+    "buffer_km": 5,
+    "affected_taluks": ["Raichur", "Lingasugur"]
+  },
+  {
+    "type": "flood_zone",
+    "river": "Tungabhadra",
+    "severity": "high",
+    "description": "Tungabhadra river belt — dam release and rainfall cause frequent flooding. Southern Raichur affected.",
+    "coordinates": [
+      [15.70, 76.35],
+      [15.72, 76.55],
+      [15.75, 76.75],
+      [15.78, 76.95],
+      [15.80, 77.15],
+      [15.82, 77.35]
+    ],
+    "buffer_km": 5,
+    "affected_taluks": ["Sindhanur", "Devadurga", "Manvi"]
+  },
+  {
+    "type": "alert_rule",
+    "trigger": "rain_probability_above_70",
+    "message": "⚠️ HIGH RISK: Krishna/Tungabhadra river belts may flood. Road access to hospitals in Red Zones may be compromised.",
+    "severity": "critical",
+    "actions": ["highlight_flood_zones", "notify_dashboard", "mark_roads_at_risk"]
+  }
+]
